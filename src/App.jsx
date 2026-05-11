@@ -8,7 +8,7 @@ function App() {
 
   useEffect(() => {
     // Fetch subjects from our new backend API
-    fetch('http://localhost:5000/api/subjects')
+    fetch('http://localhost:5001/api/subjects')
       .then(res => res.json())
       .then(data => {
         setSubjects(data);
