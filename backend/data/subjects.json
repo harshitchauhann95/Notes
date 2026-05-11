@@ -1,0 +1,79 @@
+[
+  {
+    "id": "CSE111",
+    "title": "ORIENTATION TO COMPUTING-I",
+    "credits": 2,
+    "type": "Core",
+    "units": 6,
+    "semester": 1
+  },
+  {
+    "id": "CSE326",
+    "title": "INTERNET PROGRAMMING LABORATORY",
+    "credits": 2,
+    "type": "Core",
+    "units": 6,
+    "semester": 1
+  },
+  {
+    "id": "INT108",
+    "title": "PYTHON PROGRAMMING",
+    "credits": 4,
+    "type": "Core",
+    "units": 6,
+    "semester": 1
+  },
+  {
+    "id": "MTH165",
+    "title": "MATHEMATICS FOR ENGINEERS",
+    "credits": 4,
+    "type": "Core",
+    "units": 6,
+    "semester": 1
+  },
+  {
+    "id": "CHE110",
+    "title": "ENVIRONMENTAL STUDIES",
+    "credits": 2,
+    "type": "Elective",
+    "pool": 1,
+    "units": 6,
+    "semester": 1
+  },
+  {
+    "id": "ECE249",
+    "title": "BASIC ELECTRICAL AND ELECTRONICS ENGINEERING",
+    "credits": 4,
+    "type": "Elective",
+    "pool": 1,
+    "units": 6,
+    "semester": 1
+  },
+  {
+    "id": "MEC136",
+    "title": "ENGINEERING DRAWING WITH AUTOCAD",
+    "credits": 4,
+    "type": "Elective",
+    "pool": 2,
+    "units": 6,
+    "semester": 1
+  },
+  {
+    "id": "PHY110",
+    "title": "ENGINEERING PHYSICS",
+    "credits": 3,
+    "type": "Elective",
+    "pool": 2,
+    "units": 6,
+    "semester": 1
+  },
+  {
+    "id": "ECE131",
+    "title": "BASIC ELECTRICAL AND ELECTRONICS ENGINEERING",
+    "credits": 4,
+    "type": "Speciality",
+    "pool": "Robotics",
+    "units": 6,
+    "semester": 1
+  }
+]
